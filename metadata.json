@@ -1,0 +1,6 @@
+{
+  "name": "Oral DNB - Haiti et la France",
+  "description": "Un site d'accompagnement et de révision pour l'oral du Diplôme National du Brevet (DNB) portant sur l'impact historique de la France sur le développement d'Haïti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
